@@ -255,3 +255,65 @@ button:hover {
     padding: 24px 18px;
   }
 }
+
+.site-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding: 22px 0;
+  border-top: 1px solid var(--line);
+}
+
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.footer-links a {
+  color: inherit;
+  text-decoration: none;
+}
+
+body.dark-mode {
+  --ink: #edf2e8;
+  --paper: #151a16;
+  --line: #3b453e;
+}
+
+body.dark-mode #about,
+body.dark-mode #skills,
+body.dark-mode .hero,
+body.dark-mode .projects-band,
+body.dark-mode .project-card {
+  background: #202720;
+  color: #edf2e8;
+  border-color: #3b453e;
+}
+
+body.dark-mode .eyebrow,
+body.dark-mode .about-copy,
+body.dark-mode .timeline-item time,
+body.dark-mode .timeline-item p,
+body.dark-mode .project-card p,
+body.dark-mode .site-footer {
+  color: #c3cbc3;
+}
+
+body.dark-mode .site-header a,
+body.dark-mode .site-footer a,
+body.dark-mode .project-card a {
+  color: #edf2e8;
+}
+
+body.dark-mode .progress {
+  background: #414b43;
+}
+
+@media (max-width: 600px) {
+  .site-footer {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
